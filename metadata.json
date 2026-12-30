@@ -1,0 +1,6 @@
+{
+  "name": "BlokStudio",
+  "description": "Studio créatif tout-en-un : éditeur graphique Canvas 2D, programmation par blocs Scratch & HTML, pixel art Block 2D et double atelier 3D (Minecraft Voxels & Modélisation PBR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
